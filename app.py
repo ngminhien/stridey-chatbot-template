@@ -14,19 +14,20 @@ import streamlit as st
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "StrideFit"
-TEN_BOT = "Stridey"
-TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Stridey, trợ lý AI của StrideFit. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+TEN_CONG_TY = "Vietnam Airline"
+TEN_BOT = "VA Bot"
+TRANG_THAI = "Trợ lý AI · Hỗ trợ chính sách & thủ tục bay 24/7"
+LOI_CHAO = "Chào bạn, mình là VA Bot, trợ lý AI của Vietnam . Mình có thể hỗ trợ giải đáp thông tin về đặt vé, hành lý, làm thủ tục."
 CAU_HOI_GOI_Y = [
-    "Mình có bao lâu để trả hàng?",
-    "Phí giao hàng bao nhiêu?",
-    "Đổi size có mất phí không?",
+    "Vé phổ thông nội địa được mang bao nhiêu kg hành lý?",
+    "Thời hạn làm thủ tục check-in online trước bao lâu?",
+    "Chuyến bay bị chậm hoặc hủy thì quyền lợi thế nào?",
+    "Điều kiện đổi ngày bay hoặc hoàn vé ra sao?",
 ]
-GOI_Y_O_NHAP = "Nhắn tin"
-HOTLINE = "1900 0000"
-MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
-LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
+GOI_Y_O_NHAP = "Nhập câu hỏi về vé, hành lý, check-in..."
+HOTLINE = "1900 1100"
+MAU_CHU_DAO = "#005E7C"  # Màu xanh cổ vịt (Teal Blue) đặc trưng của Vietnam Airlines
+LOGO = "logo_vna.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
 # =====================================================================================
 
 MODEL_MAC_DINH = "gemini-4-hydrogen"  # model trong hướng dẫn nhanh của Google, có gói miễn phí
